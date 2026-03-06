@@ -1,0 +1,12 @@
+installCRDs: true
+extraEnv:
+  - name: GOOGLE_APPLICATION_CREDENTIALS
+    value: /var/run/secrets/gcp/config.json
+volumes:
+  - name: gcp-credentials
+    secret:
+      secretName: gcp-credentials
+volumeMounts:
+  - name: gcp-credentials
+    mountPath: /var/run/secrets/gcp
+    readOnly: true

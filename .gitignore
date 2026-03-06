@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform.lock.hcl
+.terraform.tfstate.lock.info
+crash.log
+
+# Generated from template
+issuer-and-cert.yaml
+
+# GCP credentials
+gcp-credential-config.json
